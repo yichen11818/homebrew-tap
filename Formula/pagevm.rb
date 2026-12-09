@@ -1,23 +1,23 @@
 class Pagevm < Formula
   desc "Virtual Memory for LLMs — zero-chunk, zero-vector FM-Index knowledge engine"
   homepage "https://yichen11818.github.io/pagevm/"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yichen11818/pagevm/releases/download/v0.6.0/pagevm-macos-arm64.tar.gz"
-      sha256 "c5226be7bf5cc1312cd9c32430457949f45ef79b11d7c45bc3a0b3c69b435005"
+      url "https://github.com/yichen11818/pagevm/releases/download/v0.7.0/pagevm-macos-arm64.tar.gz"
+      sha256 "058568b8a3b69a320565139d90c0d7d6c9fd543105d5f8b99fde60a9f61d52c5"
     else
-      url "https://github.com/yichen11818/pagevm/releases/download/v0.6.0/pagevm-macos-x86_64.tar.gz"
-      sha256 "d819cfaf7e0a834308502b021ccef7c622eec505244c16a3a06fd31afafbfd9c"
+      url "https://github.com/yichen11818/pagevm/releases/download/v0.7.0/pagevm-macos-x86_64.tar.gz"
+      sha256 "4748de7de263c7d124a70de51a84aa3e82f9c7b2bd824e95b576cd2c854a5a0c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/yichen11818/pagevm/releases/download/v0.6.0/pagevm-linux-x86_64.tar.gz"
-      sha256 "dee51df267aeb9e1f45739ffcab1fb213a46a38992844d1a82c7f95a6f4fc8e6"
+      url "https://github.com/yichen11818/pagevm/releases/download/v0.7.0/pagevm-linux-x86_64.tar.gz"
+      sha256 "fe4f95996f77314e586e8e6dd42a55663e617ca43797a8b1018dd8e5486a0bd4"
     end
   end
 
